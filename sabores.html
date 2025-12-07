@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabores - Cookie House</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="app.js"></script>
+</head>
+<body>
+    
+    <header class="site-header small">
+        <a href="index.html" class="icon-btn" title="Voltar ao Início" style="color: white; text-decoration: none;">🏡</a>
+        <h1>Nossos Sabores</h1>
+        <div class="header-right">
+            <button id="modoEscuroBtn" class="icon-btn" title="Modo Escuro">🌗</button>
+            <a href="pedidos.html" class="icon-btn" title="Ver Carrinho">
+                🚚 <span id="contadorCarrinho_b">0</span>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <section class="controls" style="text-align: center; margin: 30px auto; max-width: 600px;">
+            <input id="buscaInput" type="search" placeholder="Qual cookie você deseja hoje? 🍪" 
+                   style="width: 70%; padding: 12px; border-radius: 25px; border: 2px solid #4A5D23; outline: none;">
+            
+            <button id="showFavs" class="btn outline" data-active="0" style="margin-top: 15px;">
+                Filtrar Favoritos 👄
+            </button>
+        </section>
+
+        <section id="listaSabores" class="card-conteiner"></section>
+    </main>
+
+    <button id="floatingCart_b_btn" class="floating-cart" onclick="window.location.href='pedidos.html'">
+        🚚 <span id="floatingCount_b">0</span>
+    </button>
+    
+</body>
+</html>

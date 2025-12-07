@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedidos - Cookie House</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="app.js"></script>
+</head>
+<body>
+
+    <header class="site-header small">
+        <div class="header-left">
+            <h1>Seu Carrinho</h1>
+        </div>
+        <div class="header-right">
+            <button id="modoEscuroBtn" class="icon-btn" title="Alternar Modo Escuro">🌗</button>
+            <a href="index.html" class="icon-btn" title="Voltar ao início">🏡</a>
+        </div>
+    </header>
+
+    <main class="pedidos-container">
+        <section id="listaPedidos" class="cart-list">
+            <p style="text-align: center; padding: 20px;">Carregando seu carrinho...</p>
+        </section>
+
+        <aside class="cart-summary">
+            <div class="summary-box">
+                <h3>Resumo</h3>
+                <hr>
+                <p>SubTotal: <strong>R$ <span id="subtotal">0.00</span></strong></p>
+                
+                <p id="promoText" class="promo-applied" style="display: none; color: #4A5D23; font-weight: bold;">
+                    🎉 Promoção automática aplicada (10% OFF)
+                </p>
+
+                <p style="font-size: 1.2em; border-top: 1px solid #ddd; padding-top: 10px;">
+                    Total: <strong>R$ <span id="totalValor">0.00</span></strong>
+                </p>
+            </div>
+
+            <div class="cart-actions-column" style="display: flex; flex-direction: column; gap: 10px; margin-top: 20px;">
+                <input id="cupom" type="text" placeholder="Insira cupom (ex: COOKIE10)" 
+                       style="padding: 10px; border-radius: 5px; border: 1px solid #4A5D23;">
+                
+                <button class="btn" onclick="aplicarCupom()" style="background-color: #3D2B1F; color: white;">
+                    Aplicar Cupom
+                </button>
+                
+                <button class="btn outline" onclick="limparCarrinhocomfirm()" style="color: #8B4513; border: 2px solid #8B4513;">
+                    Limpar Carrinho
+                </button>
+                
+                <button id="btnWhatsapp" class="btn" onclick="enviarWhatsapp()" style="background-color: #4A5D23; color: white;">
+                    Finalizar via WhatsApp
+                </button>
+            </div>
+        </aside>
+    </main>
+
+    <button id="floatingCount_c_btn" class="floating-cart">
+        🚚 <span id="floatingCount_c">0</span>
+    </button>
+
+</body>
+</html>

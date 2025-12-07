@@ -1,0 +1,355 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: #F5E6D3; 
+    color: #3D2B1F; 
+}
+h1, h2, h3 {
+  text-align: center;
+  font-weight: bold;
+}
+/*header*/
+.site-header{
+    background-color: #4A5D23; 
+    color: #F5E6D3; 
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.site-header.small{
+    padding: 15px;
+}
+.header-right .icon-btn{
+    color: #F5E6D3; 
+    font-size: 22px;
+    text-decoration: none;
+    position: relative;
+}
+.header-right span{
+    position: absolute;
+    top: -8px;
+    right: -12px;
+    background-color: #8B4513; 
+    color: #F5E6D3; 
+    padding: 3px 7px;
+    border-radius: 50%;
+    font-size: 12px;
+}
+
+.card-conteiner{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 15px;
+    padding: 20px;
+}
+.card{
+    background-color: #FFFFFF; 
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 2px 6px #0002;
+    text-align: center;
+    transition: 0.3s;
+}
+.card:hover{
+    transform: scale(1.03);
+}
+.card img{
+    width: 100%;
+    border-radius: 10px;
+    max-height: 180px;
+    object-fit: cover;
+}
+.card button{
+    padding: 10px 15px;
+    background-color: #4A5D23; 
+    border: none;
+    color: #F5E6D3; 
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+.card button:hover{
+    background-color: #8B4513; 
+}
+/*carrinho*/
+.floating-cart{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #4A5D23; 
+    color: white;
+    padding: 15px 20px;
+    border-radius: 50%;
+    font-size: 25px;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 3px 10px #0005;
+}
+.floating-cart span {
+    background-color: #8B4513; 
+    color: white;
+    padding: 3px 7px;
+    border-radius: 50%;
+    font-size: 14px;
+    position: absolute;
+    top: -8px;
+    right: -8px;
+}
+
+/*listar pedidos*/
+#listaPedidos{
+    list-style: none;
+    padding: 20px;
+}
+#listaPedidos li{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background-color: white;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 1px 6px #0003;
+}
+#listaPdedido img{
+   border-radius: 8px;
+}
+#listapedidos button{
+    margin-left: auto;
+    padding:  7px 12px;
+     background-color: #b30000; 
+     color: white;
+     border: none;
+     border-radius: 15px;
+    cursor: pointer;
+}
+
+#cookieGame{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 320px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #0006;
+    z-index: 9999;
+    text-align: center;
+}
+#cookieGame.hidden{
+    display: none;
+}
+#cookieGame h2{
+    margin-top: 0;
+}
+#cookieGame button{
+    width: 100%;
+    padding: 10px;
+    background-color: #3D2B1F; 
+    border: none;
+    color: white;
+    border-radius: 8px;
+    margin-top: 10px;
+    cursor: pointer;
+} 
+#gameCanvas{
+    background-color: #1c4d08;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+/*respom*/
+  @media (max-width: 600px){
+       .site-header{
+        flex-direction: column;
+          text-align: center;
+          gap: 10px;
+       }
+       .card{
+        margin: 0 auto;
+       }
+  }
+
+.main-nav{
+    background-color: #3D2B1F; 
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+  }
+
+.main-nav a{
+    color: #F5E6D3; 
+    text-decoration: none;
+    padding: 0 15px;
+    font-weight: bold;
+}
+.main-nav a:hover{
+    color: #D4A373; 
+}
+
+main section{
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.promo{
+    text-align: center;
+}
+.promo-time{
+    margin-top: 15px;
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #8B4513; 
+}
+.cta{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background-color: transparent;
+    box-shadow: none;
+}
+.cta .btn{
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.cta .btn:first-child{
+    background-color: #4A5D23; 
+    color: #F5E6D3; 
+}
+.cta .btn.outline{
+    background-color: transparent;
+     color: #4A5D23; 
+     border: 2px solid #4A5D23;
+}
+
+.features{ 
+   display: flex;
+   flex-wrap: wrap;
+   gap: 20px;
+   justify-content: space-between;
+}
+.feature-card{ 
+   flex: 1;
+   min-width: 250px;
+   padding: 20px;
+   text-align: center;
+   border: 1px solid #ddd;
+   border-radius: 8px;
+   background-color: #f7f7f7;
+}
+
+.about-page {
+    max-width: 800px;      
+    margin: 40px auto;     
+    padding: 20px;
+    text-align: center;    
+    line-height: 1.8;      
+    background-color: #FDF5E6; 
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+}
+.about-page h3 {
+    color: #8B4513;
+    margin-top: 30px;      
+    border-bottom: 2px solid #4A5D23; 
+    display: inline-block;
+    padding-bottom: 5px;
+}
+.about-page p {
+    font-size: 1.1em;      
+    margin-bottom: 20px;
+}
+/* --- SEÇÃO HERO --- */
+.hero-section {
+   
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('cookie new.jpeg');
+    background-size: cover;
+    background-position: center;
+    height: 400px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: #F5E6D3; 
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); 
+    margin-bottom: 20px;
+}
+
+.hero-section h2 {
+    font-size: 3em;
+    margin: 0;
+    color: #F5E6D3;
+}
+
+.hero-section p {
+    font-size: 1.2em;
+    margin: 10px 0 20px 0;
+}
+.cart-actions{
+    display:flex;
+    gap: 10px;
+    justify-content:center;
+    margin-top: 20px;
+}
+.cart-actions button{
+ background-color: #4A5D23;
+ color: white;
+ border: none;
+ border-radius: 5px;
+ padding: 5px 12px;
+ cursor: pointer; 
+ font-weight: bold;
+}
+.cart-actions button:hover{
+    background-color: #8B4513;
+}
+
+#cookieGame{
+    position: fixed;
+    top: 50%px; left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    z-index: 10000;
+}
+#gameCanvas{
+    background-color: #F5E6D3;
+    border: 2px solid #3D2B1F;
+}
+.hidden{
+    display: none;
+}
+
+.about-page{
+    max-width: 800px;
+    margin: 40px auto;
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    line-height: 1.8;
+}
+@media(max-width:600px){
+    .site-header{
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+    .hero-section h2{
+        font-size: 2.2em;
+    }
+    .cta-hero{
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Combos - Beep Café</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="app.js"></script>
+</head>
+
+<body>
+<body>
+    <header class="site-header small">
+        <h1>Combos Beep</h1>
+        <div class="header-right">
+            <a href="index.html" class="icon-btn">🏡 Início</a>
+            <a href="pedidos.html" class="icon-btn">🚚 <span id="contadorCarrinho_d">0</span></a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-content">
+                <h2>Nossos Combos</h2>
+                <p>Economize levando suas caixas favoritas!</p>
+                
+        </section>
+
+        <section id="listaCombos" class="card-conteiner">
+            <p style="text-align: center; width: 100%;">Carregando promoções exclusivas...</p>
+        </section>
+    </main>
+
+    <div id="cookieGame" class="hidden">
+        <h2>🍪 Cookie Ninja</h2>
+        <p>Pontos: <span id="score">0</span></p>
+        <canvas id="gameCanvas" width="300" height="400"></canvas>
+        <button id="CloseGame" class="btn">Fechar</button>
+    </div>
+
+    <button id="floatingCart_d" class="floating-cart" onclick="window.location.href='pedidos.html'">
+        🚚 <span id="floatingCount_c">0</span>
+    </button>
+</body>
+</body>
+</html>

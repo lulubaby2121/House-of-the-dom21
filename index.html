@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cookie House - Uma experiência a cada mordida</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="app.js"></script>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-left">
+            <h1 id="secretCookie" style="cursor: pointer;">🍪 Cookie House</h1>
+            <p id="greeting"></p>
+        </div>
+
+        <div class="header-right">
+            <button id="modoEscuroBtn" class="icon-btn" title="Modo Escuro">🌗</button>
+
+            <a href="pedidos.html" class="icon-btn" title="Ver Carrinho">
+                🚚 <span id="contadorCarrinho">0</span>
+            </a>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <a href="index.html">Início</a>
+        <a href="sabores.html">Sabores</a>
+        <a href="combo.html">Combo</a>
+        <a href="pedidos.html">Pedidos</a>
+        <a href="sobre.html">Sobre</a>
+    </nav>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-content">
+                <h2>Cookie House</h2>
+                <p>Uma experiência a cada mordida...</p>
+                <p>Jogo escondido, Procure🐱‍👤</p>
+                <p>Dica: Clicar 5 Vezes</p>
+               
+            </div>
+        </section>
+
+        <section class="promo">
+            <h1>Promoção da Semana</h1>
+            <p>Leve 5 caixas e ganhe <strong>10% OFF</strong> automaticamente!</p>
+
+            <div class="promo-time">
+                <small>A oferta acaba em:</small>
+                <div id="PromoTime">5, 4, 3, 2, 1...</div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="feature-card">
+                <h3>🍪 Artesanais</h3>
+                <p>Receitas caseiras feitas diariamente com ingredientes selecionados.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>💳 Pagamento Fácil</h3>
+                <p>Aceitamos Pix, cartão de crédito e pagamento na entrega.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🚀 Entrega Flash</h3>
+                <p>Seus cookies chegam quentinhos em tempo recorde.</p>
+            </div>
+        </section>
+    </main>
+
+    <button class="floating-cart" onclick="window.location.href='pedidos.html'">
+        🚚 <span id="floatingCount">0</span>
+    </button>
+
+    <div id="cookieGame" class="hidden">
+        <h2>Cookie Ninja 🐱‍👤</h2>
+        <p id="score">Pontos: 0</p>
+        <canvas id="gameCanvas" width="280" height="400"></canvas>
+        <button id="CloseGame">Sair do Jogo</button>
+
+
+    </div>
+
+</body>
+</html>
